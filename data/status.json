@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-02",
- "generated": "2026-12-02 17:27 UTC",
+ "as_of": "2026-12-03",
+ "generated": "2026-12-03 21:33 UTC",
  "demo": false,
  "macro": {
   "phase": "Mid",
@@ -14,8 +14,8 @@
  "exposure": "normal",
  "mood": {
   "stage": "Panic",
-  "phi": 302.6,
-  "confidence": 79,
+  "phi": 301.9,
+  "confidence": 80,
   "gauge": 25,
   "switches_per_year": 9.2,
   "turning_points": [
@@ -71,7 +71,7 @@
   ]
  },
  "health": {
-  "price_last": "2026-12-02",
+  "price_last": "2026-12-03",
   "price_stale": false,
   "price_missing": [],
   "price_sources": [
