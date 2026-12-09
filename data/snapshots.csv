@@ -35,3 +35,4 @@ date,macro_phase,macro_conf,market_phase,market_conf,exposure,top3,risk_appetite
 2026-12-03,Mid,45,Recession,50,normal,XLP XLV XLU,-0.23,Panic,25.0
 2026-12-04,Mid,42,Recession,47,reduced,XLP XLV XLE,-0.31,Panic,22.0
 2026-12-07,Mid,42,Recession,48,reduced,XLV XLP XLU,-0.31,Panic,16.0
+2026-12-08,Mid,42,Recession,52,reduced,XLV XLP XLY,-0.38,Panic,14.0
