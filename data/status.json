@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-15",
- "generated": "2026-12-15 16:04 UTC",
+ "as_of": "2026-12-14",
+ "generated": "2026-12-16 09:53 UTC",
  "demo": false,
  "macro": {
   "phase": "Mid",
@@ -9,13 +9,13 @@
  },
  "market": {
   "phase": "Recession",
-  "confidence": 58
+  "confidence": 55
  },
  "exposure": "reduced",
  "mood": {
   "stage": "Panic",
-  "phi": 310.3,
-  "confidence": 87,
+  "phi": 309.1,
+  "confidence": 86,
   "gauge": 4,
   "switches_per_year": 9.2,
   "turning_points": [
@@ -71,7 +71,7 @@
   ]
  },
  "health": {
-  "price_last": "2026-12-15",
+  "price_last": "2026-12-14",
   "price_stale": false,
   "price_missing": [],
   "price_sources": [
